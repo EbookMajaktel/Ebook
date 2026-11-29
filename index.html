@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Poradnik PDF dla JDG i mikrofirm. Cotygodniowa kontrola faktur w KSeF i poza nim, model rejestru i wzory wiadomości dla dostawców oraz biura rachunkowego.">
+  <meta name="theme-color" content="#101724">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Nie przegap faktur zakupowych">
+  <meta property="og:description" content="Praktyczny poradnik PDF dla właścicieli JDG i mikrofirm współpracujących z biurem rachunkowym.">
+  <title>Nie przegap faktur zakupowych | Poradnik PDF dla JDG i mikrofirm</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="sprzedaz.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body id="poczatek">
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2.75H6a2 2 0 0 0-2 2v14.5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8.5 15l2.25 2.25 4.5-4.5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4m8-4v4M3 10h18m-12 5 2 2 4-4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 10v10"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.75" cy="10.75" r="6.75"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 20V5a2 2 0 0 1 2-2h12v17H7a2 2 0 0 1 0-4h12M9 7h6m-6 4h4"/></symbol>
+  </svg>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+
+  <header class="masthead">
+    <div class="site-header wrap">
+      <a class="brand" href="#poczatek" aria-label="Nie przegap faktur, początek strony">
+        <span class="brand-icon"><svg class="icon"><use href="#i-doc"/></svg></span>
+        <span>Nie przegap<br><strong>faktur.</strong></span>
+      </a>
+      <button class="menu-button icon-button" type="button" aria-controls="nawigacja" aria-expanded="false" hidden>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="nawigacja" aria-label="Nawigacja główna">
+        <a href="#o-poradniku">O poradniku</a>
+        <a href="#w-srodku">Spis treści</a>
+        <a href="#podglad">Próbka</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="button button-header" href="#oferta">Kup teraz</a>
+    </div>
+  </header>
+
+  <main id="tresc" tabindex="-1">
+    <div class="hero-shell">
+      <section class="hero wrap" aria-labelledby="tytul">
+        <div class="hero-lines" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span></span> Poradnik PDF dla JDG i mikrofirm</p>
+          <h1 id="tytul">Nie przegap<br><em>faktur<br>zakupowych.</em></h1>
+          <p class="hero-description">Sprawdzaj faktury z KSeF, e-maila i paneli dostawców. Zauważ braki przed zamknięciem miesiąca i przekaż dokumenty do biura rachunkowego według ustalonej procedury.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#oferta">Kup teraz</a>
+            <a class="button button-secondary" href="#podglad">Zajrzyj do środka</a>
+          </div>
+        </div>
+        <figure class="hero-stage">
+          <picture>
+            <source media="(max-width: 640px)" srcset="assets/mockup-ebook-mobile.webp">
+            <img src="assets/mockup-ebook.webp" width="930" height="909" fetchpriority="high" alt="Mockup okładki e-booka „Nie przegap faktur zakupowych”">
+          </picture>
+          <figcaption>Wydanie 1.0 <span></span> Listopad 2026</figcaption>
+        </figure>
+      </section>
+
+      <div class="product-facts wrap" aria-label="Najważniejsze informacje o e-booku">
+        <div><span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></span><span><strong>25 stron PDF</strong><small>22 rozdziały</small></span></div>
+        <div><span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><span><strong>Plan na 7 dni</strong><small>Od ustaleń do pierwszej kontroli</small></span></div>
+        <div><span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></span><span><strong>Wzory i listy kontrolne</strong><small>Do skopiowania z poradnika</small></span></div>
+      </div>
+
+    </div>
+
+      <section class="section wrap problem" id="o-poradniku">
+        <div class="problem-copy" data-reveal>
+          <p class="eyebrow">Obieg faktur</p>
+          <h2>Zakup opłacony.<br>A gdzie jest faktura?</h2>
+          <p>Część dokumentów jest w KSeF, część w skrzynce, a fakturę za abonament trzeba pobrać z panelu dostawcy. Gdy biuro zamyka miesiąc, łatwo stracić z oczu, co już zostało przekazane, a co dopiero trzeba znaleźć.</p>
+          <ul class="problem-list">
+            <li><span></span> Faktura jest w KSeF, ale nikt jej jeszcze nie sprawdził.</li>
+            <li><span></span> Płatność widać na wyciągu, a dokumentu wciąż brakuje.</li>
+            <li><span></span> Firma i biuro rachunkowe różnie rozumieją podział zadań.</li>
+          </ul>
+        </div>
+        <figure class="problem-visual" data-reveal>
+          <picture>
+            <source media="(max-width: 600px)" srcset="assets/obieg-faktur-mobile.webp">
+            <img src="assets/obieg-faktur.webp" width="1030" height="687" loading="lazy" decoding="async" alt="Dokumenty papierowe, skrzynka pocztowa na telefonie i uporządkowana lista kontrolna">
+          </picture>
+          <figcaption>KSeF, skrzynka i panele dostawców w jednej procedurze kontroli.</figcaption>
+        </figure>
+      </section>
+
+      <section class="method-shell" id="korzysci">
+        <div class="section wrap method">
+          <div class="section-intro" data-reveal>
+            <p class="eyebrow">Procedura kontroli</p>
+            <h2>Jeden sposób na zebranie dokumentów z kilku miejsc.</h2>
+            <p>Poradnik łączy tematy, których zwykle szukasz osobno. Dostajesz kolejność czynności, układ prostego rejestru i wzory wiadomości. Pierwszy cykl możesz przejść z aplikacją do KSeF, folderem i arkuszem, z których już korzystasz.</p>
+          </div>
+          <div class="method-grid" data-reveal>
+            <article>
+              <span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+              <h3>Ustal termin i zakres kontroli</h3>
+              <p>Ułóż tygodniowy rytm i zapisz, które panele, skrzynki oraz zakres dat trzeba sprawdzić.</p>
+            </article>
+            <article>
+              <span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span>
+              <h3>Rozpoznaj brakujący dokument</h3>
+              <p>Porównaj zakupy i płatności z listą faktur. Wpisz do rejestru to, co trzeba wyjaśnić.</p>
+            </article>
+            <article>
+              <span class="tile-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <h3>Uzgodnij przekazanie do biura</h3>
+              <p>Ustal odpowiedzialność, termin i wspólny kanał. Zapisz wysyłkę oraz uzgodnione potwierdzenie odbioru.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap contents" id="w-srodku">
+        <div class="contents-intro" data-reveal>
+          <p class="eyebrow">Zawartość e-booka</p>
+          <h2>Od pierwszego logowania do zamknięcia miesiąca.</h2>
+          <p>W 22 rozdziałach przejdziesz od sprawdzenia dostępu do KSeF do pierwszego pełnego przeglądu dokumentów. Przykładowy miesiąc małej firmy pokazuje, jak te kroki działają razem.</p>
+          <a class="text-link" href="#podglad">Zobacz trzy strony poradnika</a>
+        </div>
+        <div class="contents-list" data-reveal>
+          <article><span>01–05</span><div><h3>Odpowiedzialność, narzędzia i dostęp do KSeF</h3><p>Podział zadań z biurem, kontekst NIP i widok faktur zakupowych.</p></div></article>
+          <article><span>06–10</span><div><h3>Tygodniowy rytm i sposób wykrywania braków</h3><p>Źródła poza KSeF, porównanie trzech list i postępowanie, gdy faktury brakuje.</p></div></article>
+          <article><span>11–15</span><div><h3>Przekazywanie dokumentów i model rejestru</h3><p>Statusy faktur, zasady przekazywania dokumentów i przykłady nietypowych sytuacji.</p></div></article>
+          <article><span>16–22</span><div><h3>Plan na siedem dni i materiały do wdrożenia</h3><p>Wzory wiadomości, listy kontrolne, mierniki, plan awaryjny i źródła.</p></div></article>
+        </div>
+      </section>
+
+      <section class="preview-shell" id="podglad">
+        <div class="section wrap">
+          <div class="section-intro" data-reveal>
+            <p class="eyebrow">Podgląd PDF</p>
+            <h2>Zobacz przykładowe strony.</h2>
+            <p>Otwórz stronę, aby przeczytać ją w powiększeniu.</p>
+          </div>
+          <div class="sample-grid" data-reveal>
+            <a class="sample" href="assets/spis-tresci.webp" data-sample>
+              <span class="sample-art"><img src="assets/spis-tresci-mini.webp" width="330" height="467" alt="" loading="lazy" decoding="async"><span class="sample-zoom"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span></span>
+              <span class="sample-title">Spis treści</span><span class="sample-caption">Wszystkie 22 rozdziały</span>
+            </a>
+            <a class="sample" href="assets/rytm-kontroli.webp" data-sample>
+              <span class="sample-art"><img src="assets/rytm-kontroli-mini.webp" width="330" height="467" alt="" loading="lazy" decoding="async"><span class="sample-zoom"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span></span>
+              <span class="sample-title">Rytm kontroli</span><span class="sample-caption">Przykładowy harmonogram</span>
+            </a>
+            <a class="sample" href="assets/rejestr-faktur.webp" data-sample>
+              <span class="sample-art"><img src="assets/rejestr-faktur-mini.webp" width="330" height="467" alt="" loading="lazy" decoding="async"><span class="sample-zoom"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span></span>
+              <span class="sample-title">Model rejestru</span><span class="sample-caption">Kolumny i statusy faktur</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section wrap audience">
+        <div data-reveal>
+          <p class="eyebrow">Dla kogo</p>
+          <h2>Dla osób, które robią zakupy firmowe i współpracują z biurem.</h2>
+        </div>
+        <ul class="audience-list" data-reveal>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Prowadzisz JDG lub mikrofirmę i samodzielnie kontrolujesz dokumenty zakupowe.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Biuro pobiera faktury z KSeF, a Ty zbierasz dokumenty spoza systemu.</span></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Zakupy robi kilka osób i chcesz ustalić, kto sprawdza faktury, wyjaśnia braki i przekazuje dokumenty.</span></li>
+        </ul>
+      </section>
+
+      <section class="offer wrap" id="oferta" aria-labelledby="oferta-tytul">
+        <div class="offer-image">
+          <img src="assets/okladka.webp" width="420" height="595" loading="lazy" decoding="async" alt="Oryginalna okładka poradnika">
+        </div>
+        <div class="offer-copy">
+          <p class="eyebrow hero-eyebrow"><span></span> E-book w formacie PDF</p>
+          <h2 id="oferta-tytul">Nie przegap faktur zakupowych</h2>
+          <ul class="offer-list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 25 stron, w tym procedura kontroli i plan wdrożenia</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Model rejestru faktur i listy kontrolne</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Wzory wiadomości do księgowej i dostawcy</li>
+          </ul>
+          <div class="offer-purchase">
+            <div><p class="offer-small">Cena e-booka</p><p class="offer-price" id="cena">Do uzupełnienia (zł)</p></div>
+            <a class="button button-primary" id="kup-teraz" href="#status-zakupu">Kup teraz</a>
+          </div>
+          <p class="sales-status" id="status-zakupu" tabindex="-1">Wersja demonstracyjna. Sprzedaż jest jeszcze nieaktywna.</p>
+          <p class="delivery" id="dostawa">Planowana dostawa po uruchomieniu sprzedaży to e-mail z odnośnikiem do pobrania PDF.</p>
+        </div>
+      </section>
+
+      <section class="section wrap faq" id="faq">
+        <div data-reveal><p class="eyebrow">FAQ</p><h2>Przed zakupem</h2></div>
+        <div class="questions" data-reveal>
+          <details><summary>W jakim formacie otrzymam poradnik?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>W formacie PDF. Publikacja liczy 25 stron. Wzory wiadomości, listy kontrolne i model rejestru są częścią tego pliku.</p></details>
+          <details><summary>Jak otrzymam e-book po zakupie?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p id="dostawa-faq">Sprzedaż jest jeszcze nieaktywna. Po uruchomieniu płatności planowana jest dostawa linku do pobrania na adres e-mail podany przy zamówieniu.</p></details>
+          <details><summary>Czy otworzę PDF na telefonie?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Tak, w aplikacji obsługującej PDF lub w przeglądarce, która wyświetla ten format. Strony mają układ A4, więc tabele na małym ekranie można powiększyć.</p></details>
+          <details><summary>Czy poradnik jest dla początkujących?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Tak. Zaczyna od sprawdzenia dostępu i widoku faktur zakupowych. Później prowadzi przez kontrolę, rejestr i przekazanie dokumentów. Ma charakter organizacyjny i edukacyjny.</p></details>
+          <details><summary>Czy poradnik przyda się, jeśli biuro pobiera faktury z KSeF?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Tak. Poradnik pokazuje, jak ustalić z biurem zakres odpowiedzialności, sprawdzić synchronizację i zebrać dokumenty z pozostałych kanałów.</p></details>
+          <details><summary>Czy otrzymam osobny arkusz Excel?<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Otrzymasz plik PDF. Zawarte w nim nagłówki i statusy rejestru możesz skopiować do swojego arkusza.</p></details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <div>
+          <a class="brand" href="#poczatek" aria-label="Nie przegap faktur, wróć na początek strony"><span class="brand-icon"><svg class="icon"><use href="#i-doc"/></svg></span><span>Nie przegap<br><strong>faktur.</strong></span></a>
+          <p>Poradnik dla JDG i mikrofirm współpracujących z biurem rachunkowym.</p>
+        </div>
+        <div>
+          <h2>Sprzedawca i kontakt</h2>
+          <p id="dane-sprzedawcy">Dane sprzedawcy do uzupełnienia</p>
+          <p><span data-footer-slot="email">Adres kontaktowy do uzupełnienia</span></p>
+        </div>
+        <div>
+          <h2>Informacje dla kupujących</h2>
+          <ul><li><span data-footer-slot="regulamin">Regulamin sklepu (do uzupełnienia)</span></li><li><span data-footer-slot="prywatnosc">Polityka prywatności (do uzupełnienia)</span></li><li><span data-footer-slot="prawaKonsumenta">Prawa konsumenta (do uzupełnienia)</span></li></ul>
+        </div>
+      </div>
+      <div class="wrap footer-bottom"><p>Wydanie 1.0 · Listopad 2026</p><a href="#poczatek">Wróć na górę</a></div>
+    </footer>
+
+  <dialog class="sample-dialog" id="czytnik" aria-labelledby="czytnik-tytul">
+    <div class="reader-header">
+      <div><h2 id="czytnik-tytul"></h2><p id="czytnik-licznik"></p></div>
+      <div class="reader-controls">
+        <button type="button" class="icon-button" id="czytnik-wstecz" aria-label="Poprzednia strona"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <button type="button" class="icon-button" id="czytnik-dalej" aria-label="Następna strona"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+        <button type="button" class="icon-button" id="czytnik-zamknij" aria-label="Zamknij podgląd" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+    <div class="reader-tools"><button type="button" id="czytnik-powieksz" aria-pressed="false">Powiększ stronę</button></div>
+    <div class="reader-image" id="obszar-probki" role="region" aria-label="Obraz strony e-booka" tabindex="0"><img id="czytnik-strona" width="1072" height="1516" alt=""></div>
+  </dialog>
+</body>
+</html>
